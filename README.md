@@ -5,6 +5,7 @@
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-apoyar-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/rhidalgo)
 [![Patreon](https://img.shields.io/badge/Patreon-suscribirse-F96854?logo=patreon&logoColor=white)](https://www.patreon.com/16966547/join)
+[![Listed on ValtersIT IT Projects](https://www.valtersit.com/it-projects/badge.svg)](https://www.valtersit.com/it-projects/)
 
 **Diseño 3D con OpenSCAD e IA, listo para imprimir en tu impresora: Bambu Lab, Prusa, Creality, Elegoo, Anycubic, Snapmaker o UltiMaker.**
 
