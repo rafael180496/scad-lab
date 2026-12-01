@@ -37,7 +37,7 @@ Consecuencias que rigen cualquier fase:
 | Capa | Tecnología |
 |---|---|
 | Desktop | Wails v2 (WebKit en macOS, WebView2 en Windows) |
-| Backend | Go 1.27, sin CGO |
+| Backend | Go 1.27.4, sin CGO |
 | Base local | SQLite (`modernc.org/sqlite`) — `scadlab.db` |
 | Frontend | React 19 + TypeScript estricto + Vite 7 + Tailwind v4 |
 | Visor 3D (S2) | three.js / React Three Fiber |

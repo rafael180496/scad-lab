@@ -9,12 +9,12 @@ comprueba que su SHA-256 aparezca en este README.
 
 | Campo | Valor |
 |---|---|
-| Versión | **0.2.2** |
-| Archivo | `ScadLab-v0.2.2.dmg` |
-| Tamaño | 19 519 866 bytes (18,6 MB) |
-| SHA-256 | `a30b5712036e76310a1cebb4f2a693afa4d30b1569513669fec753c8248e4dc5` |
+| Versión | **0.2.3** |
+| Archivo | `ScadLab-v0.2.3.dmg` |
+| Tamaño | 21 153 488 bytes (20,2 MB) |
+| SHA-256 | `05ef5d810b9497db9ffa805288cf3c066510e82ea31eae3118d18b1bf94b1854` |
 | Arquitectura | arm64 (Apple Silicon) |
-| Descarga | https://github.com/rafael180496/scad-lab/releases/download/v0.2.2/ScadLab-v0.2.2.dmg |
+| Descarga | https://github.com/rafael180496/scad-lab/releases/download/v0.2.3/ScadLab-v0.2.3.dmg |
 
 ### Compatibilidad verificada
 
@@ -47,7 +47,7 @@ que hace Wails). Gatekeeper avisa «desarrollador no identificado» o que la app
 
 ## Instalación
 
-1. Descarga `ScadLab-v0.2.2.dmg` desde el Release.
+1. Descarga `ScadLab-v0.2.3.dmg` desde el Release.
 2. Ábrelo y arrastra `ScadLab.app` a **Aplicaciones**.
 3. La primera vez, **clic derecho → Abrir** (no doble clic) y confirma.
 4. Si macOS dice que está dañada: `xattr -cr /Applications/ScadLab.app`.
@@ -65,10 +65,10 @@ que hace Wails). Gatekeeper avisa «desarrollador no identificado» o que la app
 ## Regenerar este artefacto
 
 ```bash
-cat VERSION                          # 0.2.2
+cat VERSION                          # 0.2.3
 ./scripts/package-all.sh             # .dmg + .exe en build/bin/
-cp build/bin/ScadLab-v0.2.2.dmg releases/macos/
-shasum -a 256 releases/macos/ScadLab-v0.2.2.dmg
+cp build/bin/ScadLab-v0.2.3.dmg releases/macos/
+shasum -a 256 releases/macos/ScadLab-v0.2.3.dmg
 ```
 
 `package-macos.sh` solo corre en macOS (usa `hdiutil`). Una recompilación no da un

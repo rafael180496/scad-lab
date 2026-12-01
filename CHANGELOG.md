@@ -7,6 +7,20 @@ empaquetarla (ver `.claude/specs/releases.md`).
 
 ## [Unreleased]
 
+## [0.2.3] - 2026-12-01
+
+### Seguridad
+
+- **Dependencias al día y sin vulnerabilidades conocidas.** Un escaneo marcó fallos
+  críticos y altos en librerías que ScadLab lleva dentro (`golang.org/x/net`,
+  `x/crypto`, `x/image`, `x/text`, el servidor `echo` que usa Wails, la biblioteca
+  estándar de Go 1.27.0 y `dompurify`, que trae el editor Monaco). Ahora se compila con
+  Go 1.27.4, Wails 2.17.1, `x/net` 0.63, `x/crypto` 0.59, `x/image` 0.48, `x/text` 0.44,
+  `echo` 4.16.6, Monaco 0.58 con `dompurify` 3.5.0 y `cross-spawn` 7.1.2 (forzados en
+  `pnpm-workspace.yaml`), además de SQLite, three.js, dockview y el resto de librerías
+  en su última versión compatible. El entorno de desarrollo pasa a Node 26.14.0 (LTS) y
+  pnpm 11.29. `govulncheck` y `pnpm audit` no encuentran nada.
+
 ### Corregido
 
 - **Las herramientas de la IA fallaban por el nombre de un argumento.** Los modelos
